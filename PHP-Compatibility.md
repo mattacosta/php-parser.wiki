@@ -1,5 +1,3 @@
-# PHP Compatibility
-
 ## Expressions
 
 ### RHS of byref assignments cannot be an invocation expression.
