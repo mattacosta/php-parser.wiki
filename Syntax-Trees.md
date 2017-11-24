@@ -1,5 +1,3 @@
-# Syntax trees
-
 ## Structure
 
 A syntax tree is composed of three primary components. Together, they represent
