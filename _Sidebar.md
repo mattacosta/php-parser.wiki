@@ -1,13 +1,13 @@
-Home
+**Home**
 - [Overview](https://github.com/mattacosta/php-parser/wiki/Overview)
 
-News
+**News**
 - Roadmap
 
-Contributor Guide
+**Contributor Guide**
 - Coding standards
 - Issue labels
 - Tools
 
-Help
+**Help**
 - [FAQ](https://github.com/mattacosta/php-parser/wiki/FAQ)
