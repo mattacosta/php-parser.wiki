@@ -5,7 +5,7 @@
 - Roadmap
 
 **Contributor Guide**
-- Coding standards
+- [Coding standards](https://github.com/mattacosta/php-parser/wiki/Coding-Standards)
 - Issue labels
 - Tools
 
