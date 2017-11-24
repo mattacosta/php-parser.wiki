@@ -49,10 +49,13 @@ Every class derived from a `SyntaxNode` also inherits methods that can be used
 to explore the syntax tree.
 
 These methods include, but are not limited to:
-- `ancestorsAndSelf()`
-- `childNodes()`
-- `childTokens()`
 - `firstAncestorOrSelf()`
+- `firstToken()`
+- `getAncestors()`
+- `getAncestorsAndSelf()`
+- `getChildNodes()`
+- `getChildTokens()`
+- `lastToken()`
 
 ### Syntax visitors
 
