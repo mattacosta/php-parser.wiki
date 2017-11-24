@@ -1,5 +1,3 @@
-# Coding standards
-
 - [Whitespace](#whitespace)
 - [Strings](#strings)
 - [Semicolons](#semicolons)
