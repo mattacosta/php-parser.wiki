@@ -9,9 +9,6 @@
 ### Open (pending)
 - [`postponed`](https://github.com/mattacosta/php-parser/labels/postponed)
   - The issue is waiting on another change or community feedback.
-- [`upstream`](https://github.com/mattacosta/php-parser/labels/upstream)
-  - The issue is caused by a problem in a dependency.
-  - If the issue does not have a solution, it should also be labeled with `postponed`.
 
 ### Open (uncategorized)
 - [`needs-more-info`](https://github.com/mattacosta/php-parser/labels/needs-more-info)
