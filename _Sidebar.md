@@ -6,7 +6,7 @@
 
 **Contributor Guide**
 - [Coding standards](https://github.com/mattacosta/php-parser/wiki/Coding-Standards)
-- Issue labels
+- [Issue labels](https://github.com/mattacosta/php-parser/wiki/Issue-labels)
 - Tools
 
 **Help**
