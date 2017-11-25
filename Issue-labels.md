@@ -7,15 +7,13 @@
   - The issue does not need to be fixed.
 
 ### Open (pending)
-- [`postponed`](https://github.com/mattacosta/php-parser/labels/postponed)
-  - The issue is waiting on another change or community feedback.
-
-### Open (uncategorized)
 - [`needs-more-info`](https://github.com/mattacosta/php-parser/labels/needs-more-info)
   - A maintainer needs more information to resolve an issue, such as reproducible
     steps for bugs, or clarification for feature requests.
   - If an issue with this label does not receive a reply within 7 days, the
     issue may be closed.
+- [`postponed`](https://github.com/mattacosta/php-parser/labels/postponed)
+  - The issue is waiting on another change or community feedback.
 
 ## Priority labels
 These labels are not applied to feature requests.
