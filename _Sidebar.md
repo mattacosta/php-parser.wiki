@@ -1,5 +1,6 @@
 **Home**
 - [Overview](https://github.com/mattacosta/php-parser/wiki/Overview)
+- [PHP compatibility](https://github.com/mattacosta/php-parser/wiki/PHP-compatibility)
 
 **News**
 - Roadmap
