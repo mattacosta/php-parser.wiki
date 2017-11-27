@@ -11,14 +11,15 @@
 ### Open (pending)
 - [`needs-more-info`](https://github.com/mattacosta/php-parser/labels/needs-more-info)
   - A maintainer needs more information to resolve an issue, such as reproducible
-    steps for bugs, or clarification for feature requests.
+    steps for bugs, or clarification of a feature request.
   - If an issue with this label does not receive a reply within 7 days, the
     issue may be closed.
 - [`postponed`](https://github.com/mattacosta/php-parser/labels/postponed)
   - The issue is waiting on another change or community feedback.
 
 ## Priority labels
-These labels are not applied to feature requests.
+These labels are not applied to feature requests. Bugs and tasks that do not
+have a priorty label are considered to be `severity-normal` by default.
 
 If a maintainer decides that an issue does not block a release, its severity
 may be downgraded.
@@ -35,8 +36,7 @@ may be downgraded.
   - The issue may make a single feature unusable and does not have a workaround.
   - The issue is a significant developer experience regression.
   - The issue is a significant user experience regression.
-  - The issue cannot be resolved in a patch-level version update.
-- [`severity-normal`](https://github.com/mattacosta/php-parser/labels/severity-normal) (default)
+- [`severity-normal`](https://github.com/mattacosta/php-parser/labels/severity-normal)
   - The issue has a workaround.
 - [`severity-minor`](https://github.com/mattacosta/php-parser/labels/severity-minor)
   - The issue is cosmetic, such as an incorrect comment, typo, or bad formatting.
@@ -52,6 +52,6 @@ milestone, and may be resolved by a first-time contributor.
   - The issue will likely require many changes.
   - The issue should not disrupt other components.
 - [`difficulty-advanced`](https://github.com/mattacosta/php-parser/labels/difficulty-advanced)
-  - The issue will likely require knowledge of multiple components.
+  - The issue will likely require knowledge of multiple components
   - The issue may require knowledge of code provided by a dependency.
   - The issue may require the use of other developer tool(s).
