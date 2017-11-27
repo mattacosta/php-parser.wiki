@@ -36,6 +36,7 @@ may be downgraded.
   - The issue may make a single feature unusable and does not have a workaround.
   - The issue is a significant developer experience regression.
   - The issue is a significant user experience regression.
+  - The issue cannot be resolved in a patch-level version update.
 - [`severity-normal`](https://github.com/mattacosta/php-parser/labels/severity-normal)
   - The issue has a workaround.
 - [`severity-minor`](https://github.com/mattacosta/php-parser/labels/severity-minor)
@@ -52,6 +53,6 @@ milestone, and may be resolved by a first-time contributor.
   - The issue will likely require many changes.
   - The issue should not disrupt other components.
 - [`difficulty-advanced`](https://github.com/mattacosta/php-parser/labels/difficulty-advanced)
-  - The issue will likely require knowledge of multiple components
+  - The issue will likely require knowledge of multiple components.
   - The issue may require knowledge of code provided by a dependency.
   - The issue may require the use of other developer tool(s).
