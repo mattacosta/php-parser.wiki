@@ -3,6 +3,8 @@
 - [`duplicate`](https://github.com/mattacosta/php-parser/labels/duplicate)
   - The issue is already being tracked.
   - These issues should always have a link to the original.
+- [`outdated`](https://github.com/mattacosta/php-parser/labels/outdated)
+  - The issue applies to a version that is no longer supported.
 - [`wontfix`](https://github.com/mattacosta/php-parser/labels/wontfix)
   - The issue does not need to be fixed.
 
