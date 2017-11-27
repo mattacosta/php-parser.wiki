@@ -1,5 +1,6 @@
 **Home**
 - [Design overview](https://github.com/mattacosta/php-parser/wiki/Design-overview)
+  - [Syntax trees](https://github.com/mattacosta/php-parser/wiki/Syntax-trees)
 - [PHP compatibility](https://github.com/mattacosta/php-parser/wiki/PHP-compatibility)
 
 **News**
