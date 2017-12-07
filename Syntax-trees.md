@@ -31,7 +31,7 @@ let statement = <ExpressionStatementSyntaxNode>statements[0];
 let assignmentExpr = <AssignmentSyntaxNode>statement.expression;
 
 // $a
-let variable = <LocalVariablSyntaxNode>assignmentExpr.leftOperand;
+let variable = <LocalVariableSyntaxNode>assignmentExpr.leftOperand;
 // $b + 1
 let binaryExpr = <BinarySyntaxNode>assignmentExpr.rightOperand;
 
