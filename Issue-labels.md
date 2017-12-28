@@ -17,9 +17,9 @@
 - [`postponed`](https://github.com/mattacosta/php-parser/labels/postponed)
   - The issue is waiting on another change or community feedback.
 
-## Priority labels
+## Severity labels
 These labels are not applied to feature requests. Bugs and tasks that do not
-have a priorty label are considered to be `severity-normal` by default.
+have a severity label are considered to be `severity-normal` by default.
 
 If a maintainer decides that an issue does not block a release, its severity
 may be downgraded.
