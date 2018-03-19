@@ -1,6 +1,7 @@
 ## Getting started
 - [Design overview][Wiki_DesignOverview]
   - [Syntax trees][Wiki_SyntaxTrees]
+  - [Error recovery][Wiki_ErrorRecovery]
 
 ## Contributing
 All new contributors should start by reading the
@@ -26,6 +27,7 @@ determine the expected result.
 [File_Contributing.md]: https://github.com/mattacosta/php-parser/blob/master/CONTRIBUTING.md
 [Wiki_CodingStandards]: https://github.com/mattacosta/php-parser/wiki/Coding-standards
 [Wiki_DesignOverview]: https://github.com/mattacosta/php-parser/wiki/Design-overview
+[Wiki_ErrorRecovery]: https://github.com/mattacosta/php-parser/wiki/Error-recovery
 [Wiki_FAQ]: https://github.com/mattacosta/php-parser/wiki/FAQ
 [Wiki_IssueLabels]: https://github.com/mattacosta/php-parser/wiki/Issue-labels
 [Wiki_SyntaxTrees]: https://github.com/mattacosta/php-parser/wiki/Syntax-trees
