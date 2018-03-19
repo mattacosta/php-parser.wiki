@@ -4,13 +4,9 @@ describes every character in a source file. Additionally, the parser is also
 designed to gracefully handle errors and create helpful diagnostics that can be
 reported back to the user.
 
+For more information see the following topics:
 
 ## Data structures
 - [Syntax trees](https://github.com/mattacosta/php-parser/wiki/Syntax-trees)
-- Diagnostics
-
-## Lexer
-Coming soon.
-
-## Parser
-Coming soon.
+## Parsing
+- [Error recovery](https://github.com/mattacosta/php-parser/wiki/Error-recovery)
