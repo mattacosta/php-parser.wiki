@@ -1,4 +1,5 @@
-These are intentional differences from the PHP specification.
+These are intentional differences from PHP. Ideally, this should only include
+deprecated features that do not see widespread use.
 
 ## Expressions
 
@@ -14,5 +15,5 @@ $a instanceof A instanceof B;  // Works!
 
 **After:**
 
-An error is generated if an operand is preceeded and followed by an `instanceof`
+An error is generated if an operand is preceded and followed by an `instanceof`
 operator.
