@@ -250,7 +250,7 @@
 <tbody>
 <tr><td>
 
-|  | Identifiers | Variables |
+| Length | Identifiers | Variables |
 | :-- | --: | --: |
 | 1 | 12045 | 0 |
 | 2 | 7514 | 4818 |
@@ -267,7 +267,7 @@
 
 </td><td>
 
-| | Identifiers | Variables |
+| Length | Identifiers | Variables |
 | :-- | --: | --: |
 | 1 | 193 | 0 |
 | 2 | 17158 | 6876 |
@@ -285,3 +285,19 @@
 </td></tr>
 </tbody>
 </table>
+
+#### Drupal breakdown
+
+| | Identifiers | Variables | Well Known |
+| :-- | --: | --: | --: |
+| No trivia | 478111 | 137103 | 2080222 |
+| Single space | 177063 | 193868 | 594446 |
+| Other trivia | 9126 | 196989 | 324590 |
+
+#### Magento2 breakdown
+
+| | Identifiers | Variables | Well Known |
+| :-- | --: | --: | --: |
+| No trivia | 1571154 | 291282 | 4165472 |
+| Single space | 313574 | 403744 | 823201 |
+| Other trivia | 42487 | 376408 | 951308 |
